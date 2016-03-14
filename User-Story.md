@@ -1,22 +1,20 @@
+
 USER STORY #1
 
-Card:As a user, I want to be able to bet money on the game so I can win money through playing this game.
+Card:As a player, I want to have a beautiful interface that display my score and the result. 
 
 Conversation:
 
--Player starts with $100.
+-The player can see his/her score 
 
--The dealer has unlimited money.
+-The player can clearly see his actions like hit, stay and split.
 
--Player bets $2 to starts the game.
+-The player can see who won the game.
 
--The player can choose to double down their bet during the game. a Double Down equals a double bet, a Hit, and a Stay. 
+-The player can see his/her cards.
 
--Winner takes the money.
+Confirmation:We have an interface that has score, result, card and actions.
 
--If the game is a draw the money stays where it is.
-
-Confirmation: The game will starts with $2 bet and the user can choose to double down their bet. If the player wins the game they get double amount of his/her bet. If the game is a draw the money stays where it is.
 
 USER STORY #2
 
@@ -47,3 +45,23 @@ Conversation:
 -If at any point the dealer's hand is worth more then 21, then the dealer immediately looses and the player wins.
 
 Confirmation: We will have a dealer in the game that acts exactly as the rules. The dealer will hit if they have less than 17.
+
+USER STORY #4
+
+Card:As a user, I want to be able to bet money on the game so I can win money through playing this game.
+
+Conversation:
+
+-Player starts with $100.
+
+-The dealer has unlimited money.
+
+-Player bets $2 to starts the game.
+
+-The player can choose to double down their bet during the game. a Double Down equals a double bet, a Hit, and a Stay. 
+
+-Winner takes the money.
+
+-If the game is a draw the money stays where it is.
+
+Confirmation: The game will starts with $2 bet and the user can choose to double down their bet. If the player wins the game they get double amount of his/her bet. If the game is a draw the money stays where it is.
